@@ -1,0 +1,10 @@
+{
+  "required": false,
+  "package": "foo.starred.onerpc.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "foo.starred.onerpc.mixin.loader.OneRPCModMixinLoaderPlugin",
+  "mixins": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

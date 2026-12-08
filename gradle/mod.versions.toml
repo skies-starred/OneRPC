@@ -1,0 +1,6 @@
+[versions]
+id = "onerpc"
+name = "OneRPC"
+version = "0.0.1"
+group = "foo.starred"
+tweaker = "onerpc.accesswidener"
